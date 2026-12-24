@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# 全局 gitignore 可能排除 lib/，插件入口必须反向放行
+!lib/
+!lib/**

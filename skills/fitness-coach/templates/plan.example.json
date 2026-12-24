@@ -1,0 +1,68 @@
+{
+  "window_hours": 48,
+  "tolerance_hours": 3,
+  "exercises": [
+    {
+      "name": "坐姿推胸",
+      "en": "Chest Press",
+      "direction": "双手向前水平推",
+      "muscle": "胸",
+      "load": "20 kg",
+      "sets_reps": "2×8–10",
+      "rir_target": 2
+    },
+    {
+      "name": "高位下拉",
+      "en": "Lat Pulldown",
+      "direction": "横杆往下拉到锁骨/上胸",
+      "muscle": "背阔",
+      "load": "30 kg",
+      "sets_reps": "2×8–12",
+      "rir_target": 2
+    },
+    {
+      "name": "坐姿腿弯举",
+      "en": "Leg Curl",
+      "direction": "脚跟往臀勾、膝弯起来",
+      "muscle": "腘绳",
+      "load": "20 kg",
+      "sets_reps": "2×8–10",
+      "rir_target": 2
+    },
+    {
+      "name": "外展",
+      "en": "Hip Abduction",
+      "direction": "两膝往外撑开",
+      "muscle": "臀中",
+      "load": "25 kg",
+      "sets_reps": "1–2×10–15",
+      "rir_target": 2
+    },
+    {
+      "name": "死虫",
+      "en": "Dead Bug",
+      "direction": "对侧手脚向远处伸、腰贴地",
+      "muscle": "核心抗伸展",
+      "load": "自重",
+      "sets_reps": "2×6–8/侧",
+      "rir_target": 2
+    }
+  ],
+  "last": {
+    "坐姿推胸": {
+      "time": "2026-03-01T08:30",
+      "rir": 2,
+      "note": "20 kg × 2 组 10/9"
+    },
+    "坐姿腿弯举": {
+      "time": "2026-03-01T09:30",
+      "rir": 0,
+      "note": "20 kg × 2 组 8/6（第 2 组 RIR 0）"
+    },
+    "外展": {
+      "time": "2026-02-27T19:00",
+      "rir": 2,
+      "note": "25 kg × 2 组 12/12"
+    }
+  }
+}

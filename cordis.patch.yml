@@ -1,0 +1,4 @@
+# dsh-skill-fitness bundle patch: one host plugin row, no browser half.
+- insert:
+    - id: skill-fitness-coach
+      name: 'dsh-skill-fitness'

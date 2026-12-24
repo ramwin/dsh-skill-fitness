@@ -1,0 +1,57 @@
+{
+  "name": "dsh-skill-fitness",
+  "version": "0.1.0",
+  "description": "DSH skill bundle: fitness-coach — evidence-aware strength training planner, exercise cue cards with Chinese/English/direction names, 48h muscle window table, fact-only CSV logging and analysis, consistency checker, and red/yellow/green muscle map. AI 健身私教技能包：恢复窗排课、动作三件套、双进阶处方、训练记录分析与口径防漂移。",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "skills/fitness-coach",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-skill",
+    "skill",
+    "fitness",
+    "strength-training",
+    "workout",
+    "gym",
+    "resistance-training",
+    "健身",
+    "力量训练",
+    "增肌减脂"
+  ],
+  "author": {
+    "name": "ramwin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramwin/dsh-skill-fitness.git"
+  },
+  "homepage": "https://github.com/ramwin/dsh-skill-fitness#readme",
+  "bugs": {
+    "url": "https://github.com/ramwin/dsh-skill-fitness/issues"
+  }
+}
