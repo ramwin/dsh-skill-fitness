@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+- 组式规则升级：在「换机快（插销改重）+ 场地空闲不抢占」条件下，新增默认「拮抗交错配对（paired sets）」规则——同一动作两组实际间隔 ≥2 min（多关节主项 2–3 min，轻量配件 ≥90 s），明确「交错 ≠ 不休息」。
+- 明确 4 类仍用传统直组的场景（探档/新档首课、同机双功能切换、核心/腰稳定动作、拥挤慢换机）与禁止项（同肌群相似动作交错、几乎不歇的紧凑超级组）。
+- 新增组式文献依据表（Zhang 2025 *Sports Medicine* meta、Iversen 2024 JSCR RCT、Singer 2024 Bayesian meta、Schoenfeld 2016 JSCR RCT，附 PubMed/PMC 链接）。
+- 同步更新 `SKILL.md` 输出契约、`rules.md` §1/§6.2/§6.3/§7.2、速查模板 `默认组式` 占位项与 README 描述。
+
 ## 0.1.0
 
 - 首个公开版本：注册 `fitness-coach` 技能（仅宿主 `ctx.skills`，无浏览器端）。
