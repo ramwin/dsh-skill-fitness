@@ -1,6 +1,6 @@
 {
   "name": "dsh-skill-fitness",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "DSH skill bundle: fitness-coach — evidence-aware strength training planner, exercise cue cards with Chinese/English/direction names, 48h muscle window table, fact-only CSV logging and analysis, consistency checker, and red/yellow/green muscle map. AI 健身私教技能包：恢复窗排课、动作三件套、双进阶处方、训练记录分析与口径防漂移。",
   "license": "MIT",
   "type": "module",
