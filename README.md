@@ -41,7 +41,7 @@
 
 ```bash
 # 发布 24 小时内请带精确版本号（pnpm 默认 minimumReleaseAge 会跳过 24 h 内的新版本）：
-dsh plugin --profile web add dsh-skill-fitness@0.1.0
+dsh plugin --profile web add dsh-skill-fitness@0.2.0
 
 # 发布满 24 小时后也可以直接：
 dsh plugin --profile web add dsh-skill-fitness
@@ -50,10 +50,10 @@ dsh plugin --profile web add dsh-skill-fitness
 如果你的 npm/pnpm 默认走镜像且镜像尚未同步，可显式指定官方源：
 
 ```bash
-dsh plugin --profile web add dsh-skill-fitness@0.1.0 --registry https://registry.npmjs.org
+dsh plugin --profile web add dsh-skill-fitness@0.2.0 --registry https://registry.npmjs.org
 ```
 
-也可以在 Web 界面 **Plugins → Add plugin** 里填 `dsh-skill-fitness@0.1.0` 安装。
+也可以在 Web 界面 **Plugins → Add plugin** 里填 `dsh-skill-fitness@0.2.0` 安装。
 
 **装完重启一次 `dsh web`**（这是纯宿主技能包，启动时通过 `ctx.skills.register` 注册技能），
 之后新会话即可在技能目录看到 `fitness-coach`。若你的 profile 不叫 `web`，把 `--profile` 换成对应名字。
